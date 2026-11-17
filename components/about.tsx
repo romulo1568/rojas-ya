@@ -91,7 +91,7 @@ export function About() {
             >
               <div className="aspect-video relative rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=2070&auto=format&fit=crop"
+                  src="/images/foto_somos.webp"
                   alt="Planta de producción Cerro Blanco"
                   fill
                   className="object-cover"

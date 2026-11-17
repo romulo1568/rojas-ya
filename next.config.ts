@@ -4,6 +4,7 @@ import type { NextConfig } from "next";
 const RECLAMOS_APP_URL = "https://sugerencias-cantera.vercel.app";
 
 const nextConfig: NextConfig = {
+  allowedDevOrigins: ["192.168.18.50"],
   images: {
     remotePatterns: [
       {

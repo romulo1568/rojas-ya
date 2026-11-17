@@ -27,7 +27,7 @@ export function AreasNegocio() {
     {
       title: "Agregados",
       description: "Extracción y procesamiento de agregados de primera calidad: grava, arena, piedra triturada para concreto y asfalto.",
-      image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop",
+      image: "/images/agregados.jpg",
     },
     {
       title: "Asfalto",
@@ -37,7 +37,7 @@ export function AreasNegocio() {
     {
       title: "Logística y Distribución",
       description: "Transporte especializado de materiales de construcción con flotilla propia y rutas optimizadas para garantizar entregas puntuales.",
-      image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop",
+      image: "/images/logistica.jpg",
     },
   ]
 

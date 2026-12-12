@@ -22,7 +22,7 @@ export function AreasNegocio() {
     {
       title: "Concreto Premezclado",
       description: "Producción y suministro de concreto de alta calidad para todo tipo de proyectos, con control de calidad riguroso y entrega oportuna.",
-      image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=2070&auto=format&fit=crop",
+      image: "/images/concreto-premezclado.jpg",
     },
     {
       title: "Agregados",

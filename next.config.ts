@@ -1,6 +1,5 @@
 import type { NextConfig } from "next";
 
-
 const RECLAMOS_APP_URL = "https://sugerencias-cantera.vercel.app";
 
 const nextConfig: NextConfig = {
@@ -22,6 +21,18 @@ const nextConfig: NextConfig = {
       {
         source: "/reclamos/:path*",
         destination: `${RECLAMOS_APP_URL}/reclamos/:path*`,
+      },
+      {
+        source: "/rrhh",
+        destination: `${RECLAMOS_APP_URL}/rrhh`,
+      },
+      {
+        source: "/rrhh/:path*",
+        destination: `${RECLAMOS_APP_URL}/rrhh/:path*`,
+      },
+      {
+        source: "/rrhh-static/:path*",
+        destination: `${RECLAMOS_APP_URL}/rrhh-static/:path*`,
       },
     ];
   },
